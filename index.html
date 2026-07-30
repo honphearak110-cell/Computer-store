@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rakxzy Shop - Modern Computer, Laptop, Gaming Equipment & High-Tech IT Solutions Store">
+  <meta name="keywords" content="Rakxzy Shop, Gaming PC, Laptop Cambodia, Graphic Card, Hardware Upgrade, IT Solutions, Mechanical Keyboard">
+  <title>Rakxzy Shop | Best Computer & Gaming Solutions</title>
+
+  <!-- Google Font - Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+     0. TOP ANNOUNCEMENT BAR & MAIN HEADER SECTION (ផ្នែក Header & Menu)
+     ========================================================================== -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <div class="top-info">
+        <span><i class="fa-solid fa-phone"></i> +855 (0) 96 888 7766</span>
+        <span><i class="fa-solid fa-envelope"></i> sales@rakxzyshop.com</span>
+        <span><i class="fa-solid fa-location-dot"></i> Phnom Penh, Cambodia</span>
+      </div>
+      <div class="top-links">
+        <a href="#about"><i class="fa-solid fa-circle-info"></i> Support</a>
+        <a href="#solution"><i class="fa-solid fa-shield-halved"></i> Warranty</a>
+        <a href="#contact"><i class="fa-solid fa-headset"></i> 24/7 Helpline</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="main-header" id="home">
+    <div class="container header-wrapper">
+      <!-- Store Logo (ឈ្មោះហាង Rakxzy Shop) -->
+      <a href="#home" class="logo">
+        <div class="logo-icon"><i class="fa-solid fa-desktop"></i></div>
+        Rakxzy <span>Shop</span>
+      </a>
+
+      <!-- Navigation Menu (ម៉ឺនុយមេ - Responsive Dropdown & Mobile Menu) -->
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#special-offers" class="nav-link">Special Offer</a></li>
+          <li><a href="#categories" class="nav-link">Shop</a></li>
+          <li><a href="#featured" class="nav-link">Product</a></li>
+          <li><a href="#laptops" class="nav-link">Laptop/Desktop</a></li>
+          <li><a href="#gaming" class="nav-link">Gaming</a></li>
+          <li><a href="#brands" class="nav-link">Brands</a></li>
+          <li><a href="#solution" class="nav-link">Solution</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action Icons: Search Box, Cart, User Profile (ប្រអប់ស្វែងរក និងកន្ត្រកទំនិញ) -->
+      <div class="header-actions">
+        <!-- Live Search Input -->
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="text" id="searchInput" class="search-input" placeholder="Search product...">
+        </div>
+
+        <!-- Shopping Cart Icon -->
+        <button class="icon-btn" id="cartToggleBtn" title="Shopping Cart">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="cart-count" id="cartBadge">0</span>
+        </button>
+
+        <!-- User Account Icon -->
+        <button class="icon-btn" id="userAccountBtn" title="User Profile" onclick="openUserModal()">
+          <i class="fa-solid fa-user"></i>
+        </button>
+
+        <!-- Mobile Menu Hamburger Button -->
+        <button class="mobile-menu-toggle" id="mobileNavBtn" aria-label="Toggle Navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Body -->
+  <main>
+
+    <!-- ==========================================================================
+       1. HERO BANNER SECTION (ផ្នែក Hero Banner)
+       ========================================================================== -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-tag"><i class="fa-solid fa-bolt"></i> Ultimate Tech Performance</span>
+          <h1 class="hero-title">Best Computer & <span>Gaming Solutions</span></h1>
+          <p class="hero-subtitle">High Performance Computers, Laptops, Gaming Accessories & IT Solutions</p>
+          <div class="hero-buttons">
+            <a href="#featured" class="btn btn-primary"><i class="fa-solid fa-bag-shopping"></i> Shop Now</a>
+            <a href="#about" class="btn btn-secondary"><i class="fa-solid fa-circle-play"></i> Learn More</a>
+          </div>
+          <div class="hero-features">
+            <div class="hero-feature-item">
+              <i class="fa-solid fa-truck-fast"></i>
+              <span>Express Delivery</span>
+            </div>
+            <div class="hero-feature-item">
+              <i class="fa-solid fa-certificate"></i>
+              <span>100% Genuine Warranty</span>
+            </div>
+            <div class="hero-feature-item">
+              <i class="fa-solid fa-headset"></i>
+              <span>Expert Tech Support</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-card-preview">
+            <img src="https://images.pexels.com/photos/7858743/pexels-photo-7858743.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="High End Gaming Computer Setup">
+            <div class="hero-floating-badge">
+              <i class="fa-solid fa-fire text-orange" style="font-size: 1.8rem; color: var(--orange);"></i>
+              <div>
+                <strong style="display:block; font-size: 1rem;">RTX 4090 Rigs</strong>
+                <span style="font-size: 0.8rem; color: #a0aec0;">Up to 25% Off Today</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       2. SPECIAL OFFER SECTION (ផ្នែកផលិតផលបញ្ចុះតម្លៃ 6 មុខ)
+       ========================================================================== -->
+    <section class="special-offer-section section-padding" id="special-offers">
+      <div class="container">
+        <div class="offer-header-flex">
+          <div>
+            <span class="section-subtitle">Flash Deals & Discounts</span>
+            <h2 class="section-title">Special Offers</h2>
+          </div>
+
+          <!-- Countdown Timer -->
+          <div class="countdown-timer">
+            <i class="fa-solid fa-clock"></i>
+            <span>Ends In:</span>
+            <div class="time-box"><span id="hours">18</span><span>HRS</span></div>
+            <span class="time-separator">:</span>
+            <div class="time-box"><span id="minutes">42</span><span>MIN</span></div>
+            <span class="time-separator">:</span>
+            <div class="time-box"><span id="seconds">15</span><span>SEC</span></div>
+          </div>
+        </div>
+
+        <div class="products-grid-6">
+          <!-- Offer 1 -->
+          <div class="offer-card" data-title="ASUS ROG Strix SCAR 18 i9-14900HX RTX 4090">
+            <div class="card-top-badges">
+              <span class="badge badge-red">-17% OFF</span>
+              <span class="badge badge-orange">Hot</span>
+            </div>
+            <div class="card-image-box">
+              <img src="https://images.pexels.com/photos/4792720/pexels-photo-4792720.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600" alt="ASUS ROG Strix Laptop">
+            </div>
+            <div class="card-content">
+              <span class="card-category">Gaming Laptop</span>
+              <h3 class="card-title"><a href="#">ASUS ROG Strix SCAR 18 (i9-14900HX / RTX 4090 / 32GB RAM)</a></h3>
+              <div class="price-box">
+                <span class="discount-price">$2,499</span>
+                <span class="original-price">$2,999</span>
+              </div>
+              <button class="add-cart-btn" onclick="addToCart('ASUS ROG Strix SCAR 18', 2499, 'https://images.pexels.com/photos/4792720/pexels-photo-4792720.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600')">
+                <i class="fa-solid fa-cart-plus"></i> Add To Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Offer 2 -->
+          <div class="offer-card" data-title="MSI Titan GT77 HX Gaming Beast">
+            <div class="card-top-badges">
+              <span class="badge badge-red">-14% OFF</span>
+              <span class="badge badge-orange">Exclusive</span>
+            </div>
+            <div class="card-image-box">
+              <img src="https://images.pexels.com/photos/30265371/pexels-photo-30265371.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600" alt="MSI Titan Laptop">
+            </div>
+            <div class="card-content">
+              <span class="card-category">Flagship Workstation</span>
+              <h3 class="card-title"><a href="#">MSI Titan GT77 HX Ultra (i9-14900HX / 64GB DDR5 / 2TB SSD)</a></h3>
+              <div class="price-box">
+                <span class="discount-price">$2,999</span>
+                <span class="original-price">$3,499</span>
+              </div>
+              <button class="add-cart-btn" onclick="addToCart('MSI Titan GT77 HX', 2999, 'https://images.pexels.com/photos/30265371/pexels-photo-30265371.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600')">
+                <i class="fa-solid fa-cart-plus"></i> Add To Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Offer 3 -->
+          <div class="offer-card" data-title="Razer Blade 16 Dual Spec Mini-LED">
+            <div class="card-top-badges">
+              <span class="badge badge-red">-18% OFF</span>
+              <span class="badge badge-orange">Sale</span>
+            </div>
+            <div class="card-image-box">
+              <img src="https://images.pexels.com/photos/30469970/pexels-photo-30469970.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600" alt="Razer Blade Laptop">
+            </div>
+            <div class="card-content">
+              <span class="card-category">Pro Gaming Laptop</span>
+              <h3 class="card-title"><a href="#">Razer Blade 16 Dual-Spec (Intel i9 / RTX 4080 / 240Hz OLED)</a></h3>
+              <div class="price-box">
+                <span class="discount-price">$2,299</span>
+                <span class="original-price">$2,799</span>
+              </div>
+              <button class="add-cart-btn" onclick="addToCart('Razer Blade 16 Dual-Spec', 2299, 'https://images.pexels.com/photos/30469970/pexels-photo-30469970.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600')">
+                <i class="fa-solid fa-cart-plus"></i> Add To Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Offer 4 -->
+          <div class="offer-card" data-title="NVIDIA GeForce RTX 4090 24GB GDDR6X">
+            <div class="card-top-badges">
+              <span class="badge badge-red">-16% OFF</span>
+              <span class="badge badge-orange">Top GPU</span>
+            </div>
+            <div class="card-image-box">
+              <img src="https://images.pexels.com/photos/6704937/pexels-photo-6704937.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600" alt="Nvidia RTX 4090 Graphic Card">
+            </div>
+            <div class="card-content">
+              <span class="card-category">Graphic Card</span>
+              <h3 class="card-title"><a href="#">NVIDIA GeForce RTX 4090 24GB OC Gaming Edition</a></h3>
+              <div class="price-box">
+                <span class="discount-price">$1,599</span>
+                <span class="original-price">$1,899</span>
+              </div>
+              <button class="add-cart-btn" onclick="addToCart('NVIDIA RTX 4090 24GB', 1599, 'https://images.pexels.com/photos/6704937/pexels-photo-6704937.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600')">
+                <i class="fa-solid fa-cart-plus"></i> Add To Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Offer 5 -->
+          <div class="offer-card" data-title="Samsung Odyssey OLED G9 49 Curved Monitor">
+            <div class="card-top-badges">
+              <span class="badge badge-red">-20% OFF</span>
+              <span class="badge badge-orange">Curved</span>
+            </div>
+            <div class="card-image-box">
+              <img src="https://images.pexels.com/photos/777001/pexels-photo-777001.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600" alt="Samsung Odyssey Monitor">
+            </div>
+            <div class="card-content">
+              <span class="card-category">Ultrawide Monitor</span>
+              <h3 class="card-title"><a href="#">Samsung Odyssey OLED G9 49" 240Hz 0.03ms Ultrawide</a></h3>
+              <div class="price-box">
+                <span class="discount-price">$1,199</span>
+                <span class="original-price">$1,499</span>
+              </div>
+              <button class="add-cart-btn" onclick="addToCart('Samsung Odyssey OLED G9', 1199, 'https://images.pexels.com/photos/777001/pexels-photo-777001.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600')">
+                <i class="fa-solid fa-cart-plus"></i> Add To Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Offer 6 -->
+          <div class="offer-card" data-title="Corsair K100 RGB Optical Mechanical Keyboard">
+            <div class="card-top-badges">
+              <span class="badge badge-red">-26% OFF</span>
+              <span class="badge badge-orange">RGB Switch</span>
+            </div>
+            <div class="card-image-box">
+              <img src="https://images.pexels.com/photos/5380584/pexels-photo-5380584.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600" alt="Mechanical Keyboard">
+            </div>
+            <div class="card-content">
+              <span class="card-category">Keyboard</span>
+              <h3 class="card-title"><a href="#">Corsair K100 RGB Optical Mechanical Gaming Keyboard</a></h3>
+              <div class="price-box">
+                <span class="discount-price">$169</span>
+                <span class="original-price">$229</span>
+              </div>
+              <button class="add-cart-btn" onclick="addToCart('Corsair K100 RGB Keyboard', 169, 'https://images.pexels.com/photos/5380584/pexels-photo-5380584.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600')">
+                <i class="fa-solid fa-cart-plus"></i> Add To Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       3. SHOP CATEGORIES SECTION (បង្ហាញ Category Cards)
+       ========================================================================== -->
+    <section class="categories-section section-padding" id="categories">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Explore Products</span>
+          <h2 class="section-title">Shop By Categories</h2>
+          <p>Find the exact high-tech equipment, gaming accessories, and custom components you need.</p>
+        </div>
+
+        <div class="categories-grid">
+          <!-- 1. Laptop -->
+          <div class="category-card" onclick="filterCategory('laptop')">
+            <div class="category-icon"><i class="fa-solid fa-laptop"></i></div>
+            <div class="category-info">
+              <h4>Laptop</h4>
+              <p>420+ Models Available</p>
+            </div>
+          </div>
+
+          <!-- 2. Desktop PC -->
+          <div class="category-card" onclick="filterCategory('desktop')">
+            <div class="category-icon"><i class="fa-solid fa-computer"></i></div>
+            <div class="category-info">
+              <h4>Desktop PC</h4>
+              <p>Workstation & Office</p>
+            </div>
+          </div>
+
+          <!-- 3. Gaming PC -->
+          <div class="category-card" onclick="filterCategory('gaming')">
+            <div class="category-icon"><i class="fa-solid fa-gamepad"></i></div>
+            <div class="category-info">
+              <h4>Gaming PC</h4>
+              <p>High FPS Custom Rigs</p>
+            </div>
+          </div>
+
+          <!-- 4. Monitor -->
+          <div class="category-card" onclick="filterCategory('monitor')">
+            <div class="category-icon"><i class="fa-solid fa-display"></i></div>
+            <div class="category-info">
+              <h4>Monitor</h4>
+              <p>4K OLED & 240Hz Displays</p>
+            </div>
+          </div>
+
+          <!-- 5. Keyboard -->
+          <div class="category-card" onclick="filterCategory('keyboard')">
+            <div class="category-icon"><i class="fa-solid fa-keyboard"></i></div>
+            <div class="category-info">
+              <h4>Keyboard</h4>
+              <p>Mechanical & Wireless</p>
+            </div>
+          </div>
+
+          <!-- 6. Mouse -->
+          <div class="category-card" onclick="filterCategory('mouse')">
+            <div class="category-icon"><i class="fa-solid fa-computer-mouse"></i></div>
+            <div class="category-info">
+              <h4>Mouse</h4>
+              <p>Ultralight Sensor Tech</p>
+            </div>
+          </div>
+
+          <!-- 7. Graphic Card -->
+          <div class="category-card" onclick="filterCategory('gpu')">
+            <div class="category-icon"><i class="fa-solid fa-microchip"></i></div>
+            <div class="category-info">
+              <h4>Graphic Card</h4>
+              <p>RTX 40 Series & RX 7000</p>
+            </div>
+          </div>
+
+          <!-- 8. SSD Storage -->
+          <div class="category-card" onclick="filterCategory('ssd')">
+            <div class="category-icon"><i class="fa-solid fa-hard-drive"></i></div>
+            <div class="category-info">
+              <h4>SSD Storage</h4>
+              <p>PCIe 5.0 NVMe High Speed</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       4. FEATURED PRODUCTS SECTION (បង្ហាញ Products ចំនួន 8)
+       ========================================================================== -->
+    <section class="featured-section section-padding" id="featured">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Top Rated Products</span>
+          <h2 class="section-title">Featured Products</h2>
+          <p>Handpicked best-selling computers, components, and gear selected for you.</p>
+        </div>
+
+        <div class="products-grid-8" id="featuredGrid">
+          <!-- Product 1 -->
+          <div class="product-card" data-category="laptop" data-title="Apple MacBook Pro 16 M3 Max 36GB">
+            <div class="card-image-box">
+              <img src="https://images.pexels.com/photos/4792720/pexels-photo-4792720.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600" alt="Apple MacBook Pro 16">
+            </div>
+            <div class="rating-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <span>(5.0)</span>
+            </div>
+            <h3 class="card-title"><a href="#">Apple MacBook Pro 16" (M3 Max / 36GB RAM / 1TB SSD)</a></h3>
+            <div class="price-box">
+              <span class="discount-price">$3,499</span>
+            </div>
+            <button class="add-cart-btn" onclick="addToCart('Apple MacBook Pro 16 M3 Max', 3499, 'https://images.pexels.com/photos/4792720/pexels-photo-4792720.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600')">
+              <i class="fa-solid fa-cart-plus"></i> Add To Cart
+            </button>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="product-card" data-category="laptop" data-title="Lenovo Legion Pro 7i Gen 8 RTX 4080">
+            <div class="card-image-box">
+              <img src="https://images.pexels.com/photos/2225618/pexels-photo-2225618.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600" alt="Lenovo Legion Pro 7i">
+            </div>
+            <div class="rating-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+              <span>(4.8)</span>
+            </div>
+            <h3 class="card-title"><a href="#">Lenovo Legion Pro 7i Gen 8 (i9-13900HX / RTX 4080)</a></h3>
+            <div class="price-box">
+              <span class="discount-price">$2,199</span>
+            </div>
+            <button class="add-cart-btn" onclick="addToCart('Lenovo Legion Pro 7i', 2199, 'https://images.pexels.com/photos/2225618/pexels-photo-2225618.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600')">
+              <i class="fa-solid fa-cart-plus"></i> Add To Cart
+            </button>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="product-card" data-category="desktop" data-title="Dell Alienware Aurora R16 Gaming PC">
+            <div class="card-image-box">
+              <img src="https://images.pexels.com/photos/30265371/pexels-photo-30265371.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600" alt="Dell Alienware Desktop">
+            </div>
+            <div class="rating-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <span>(4.9)</span>
+            </div>
+            <h3 class="card-title"><a href="#">Dell Alienware Aurora R16 Gaming PC (i7 14700F / RTX 4070 Ti)</a></h3>
+            <div class="price-box">
+              <span class="discount-price">$1,899</span>
+            </div>
+            <button class="add-cart-btn" onclick="addToCart('Dell Alienware Aurora R16', 1899, 'https://images.pexels.com/photos/30265371/pexels-photo-30265371.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600')">
+              <i class="fa-solid fa-cart-plus"></i> Add To Cart
+            </button>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="product-card" data-category="desktop" data-title="HP Omen 45L Liquid Cooled Rig">
+            <div class="card-image-box">
+              <img src="https://images.pexels.com/photos/30469970/pexels-photo-30469970.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600" alt="HP Omen 45L PC">
+            </div>
+            <div class="rating-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <span>(5.0)</span>
+            </div>
+            <h3 class="card-title"><a href="#">HP Omen 45L Cryo Chamber (i9-14900K / RTX 4090 / 64GB)</a></h3>
+            <div class="price-box">
+              <span class="discount-price">$3,299</span>
+            </div>
+            <button class="add-cart-btn" onclick="addToCart('HP Omen 45L Gaming Desktop', 3299, 'https://images.pexels.com/photos/30469970/pexels-photo-30469970.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600')">
+              <i class="fa-solid fa-cart-plus"></i> Add To Cart
+            </button>
+          </div>
+
+          <!-- Product 5 -->
+          <div class="product-card" data-category="mouse" data-title="Logitech G Pro X Superlight 2 Wireless">
+            <div class="card-image-box">
+              <img src="https://images.pexels.com/photos/28993064/pexels-photo-28993064.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600" alt="Logitech Mouse">
+            </div>
+            <div class="rating-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+              <span>(4.8)</span>
+            </div>
+            <h3 class="card-title"><a href="#">Logitech G Pro X Superlight 2 Wireless Gaming Mouse</a></h3>
+            <div class="price-box">
+              <span class="discount-price">$159</span>
+            </div>
+            <button class="add-cart-btn" onclick="addToCart('Logitech G Pro X Superlight 2', 159, 'https://images.pexels.com/photos/28993064/pexels-photo-28993064.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600')">
+              <i class="fa-solid fa-cart-plus"></i> Add To Cart
+            </button>
+          </div>
+
+          <!-- Product 6 -->
+          <div class="product-card" data-category="gaming" data-title="SteelSeries Arctis Nova Pro Wireless Headset">
+            <div class="card-image-box">
+              <img src="https://images.pexels.com/photos/7199194/pexels-photo-7199194.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600" alt="SteelSeries Gaming Headset">
+            </div>
+            <div class="rating-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <span>(4.9)</span>
+            </div>
+            <h3 class="card-title"><a href="#">SteelSeries Arctis Nova Pro Wireless Multi-System Headset</a></h3>
+            <div class="price-box">
+              <span class="discount-price">$349</span>
+            </div>
+            <button class="add-cart-btn" onclick="addToCart('SteelSeries Arctis Nova Pro', 349, 'https://images.pexels.com/photos/7199194/pexels-photo-7199194.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600')">
+              <i class="fa-solid fa-cart-plus"></i> Add To Cart
+            </button>
+          </div>
+
+          <!-- Product 7 -->
+          <div class="product-card" data-category="ssd" data-title="Kingston FURY Renegade 2TB NVMe M.2 SSD">
+            <div class="card-image-box">
+              <img src="https://images.pexels.com/photos/20391484/pexels-photo-20391484.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600" alt="Kingston NVMe SSD">
+            </div>
+            <div class="rating-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <span>(5.0)</span>
+            </div>
+            <h3 class="card-title"><a href="#">Kingston FURY Renegade 2TB NVMe PCIe 4.0 M.2 SSD (7,300MB/s)</a></h3>
+            <div class="price-box">
+              <span class="discount-price">$185</span>
+            </div>
+            <button class="add-cart-btn" onclick="addToCart('Kingston FURY 2TB SSD', 185, 'https://images.pexels.com/photos/20391484/pexels-photo-20391484.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600')">
+              <i class="fa-solid fa-cart-plus"></i> Add To Cart
+            </button>
+          </div>
+
+          <!-- Product 8 -->
+          <div class="product-card" data-category="monitor" data-title="ASUS ROG Swift 32 4K 240Hz QD-OLED Monitor">
+            <div class="card-image-box">
+              <img src="https://images.pexels.com/photos/7858742/pexels-photo-7858742.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600" alt="ASUS ROG Swift Monitor">
+            </div>
+            <div class="rating-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <span>(5.0)</span>
+            </div>
+            <h3 class="card-title"><a href="#">ASUS ROG Swift PG32UCDM 32" 4K 240Hz QD-OLED Monitor</a></h3>
+            <div class="price-box">
+              <span class="discount-price">$1,299</span>
+            </div>
+            <button class="add-cart-btn" onclick="addToCart('ASUS ROG Swift 32 4K OLED', 1299, 'https://images.pexels.com/photos/7858742/pexels-photo-7858742.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600')">
+              <i class="fa-solid fa-cart-plus"></i> Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       5. LAPTOP / DESKTOP SECTION (បង្ហាញ Laptop និង Desktop Models)
+       ========================================================================== -->
+    <section class="laptop-desktop-section section-padding" id="laptops">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Performance Computers</span>
+          <h2 class="section-title">Laptop & Desktop Models</h2>
+          <p>Explore cutting-edge laptops for creators and custom powerhouse desktop stations.</p>
+        </div>
+
+        <div class="models-grid">
+          <!-- Model 1 -->
+          <div class="model-card">
+            <div class="model-img-wrapper">
+              <img src="https://images.pexels.com/photos/4792720/pexels-photo-4792720.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600" alt="ROG Zephyrus G16">
+            </div>
+            <div class="model-body">
+              <h3 class="card-title">ROG Zephyrus G16 OLED</h3>
+              <div class="specs-list">
+                <div class="specs-item"><i class="fa-solid fa-microchip"></i> Intel Core Ultra 9 185H</div>
+                <div class="specs-item"><i class="fa-solid fa-memory"></i> 32GB LPDDR5X RAM</div>
+                <div class="specs-item"><i class="fa-solid fa-layer-group"></i> RTX 4080 12GB GDDR6</div>
+                <div class="specs-item"><i class="fa-solid fa-hard-drive"></i> 1TB PCIe 4.0 NVMe SSD</div>
+              </div>
+              <div class="price-box" style="margin-bottom: 15px;">
+                <span class="discount-price">$2,699</span>
+              </div>
+              <button class="buy-now-btn" onclick="addToCart('ROG Zephyrus G16 OLED', 2699, 'https://images.pexels.com/photos/4792720/pexels-photo-4792720.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600')">
+                <i class="fa-solid fa-bag-shopping"></i> Buy Now
+              </button>
+            </div>
+          </div>
+
+          <!-- Model 2 -->
+          <div class="model-card">
+            <div class="model-img-wrapper">
+              <img src="https://images.pexels.com/photos/30265371/pexels-photo-30265371.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600" alt="Rakxzy Hyperion Custom Rig">
+            </div>
+            <div class="model-body">
+              <h3 class="card-title">Rakxzy Hyperion Custom Rig</h3>
+              <div class="specs-list">
+                <div class="specs-item"><i class="fa-solid fa-microchip"></i> AMD Ryzen 9 7950X3D</div>
+                <div class="specs-item"><i class="fa-solid fa-memory"></i> 64GB DDR5 6000MHz RGB</div>
+                <div class="specs-item"><i class="fa-solid fa-layer-group"></i> RTX 4090 24GB Liquid Cooled</div>
+                <div class="specs-item"><i class="fa-solid fa-hard-drive"></i> 4TB Gen5 NVMe SSD</div>
+              </div>
+              <div class="price-box" style="margin-bottom: 15px;">
+                <span class="discount-price">$3,899</span>
+              </div>
+              <button class="buy-now-btn" onclick="addToCart('Rakxzy Hyperion Custom Rig', 3899, 'https://images.pexels.com/photos/30265371/pexels-photo-30265371.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600')">
+                <i class="fa-solid fa-bag-shopping"></i> Buy Now
+              </button>
+            </div>
+          </div>
+
+          <!-- Model 3 -->
+          <div class="model-card">
+            <div class="model-img-wrapper">
+              <img src="https://images.pexels.com/photos/2225618/pexels-photo-2225618.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600" alt="Apple MacBook Air M3">
+            </div>
+            <div class="model-body">
+              <h3 class="card-title">Apple MacBook Air 15" M3</h3>
+              <div class="specs-list">
+                <div class="specs-item"><i class="fa-solid fa-microchip"></i> Apple M3 Chip (8 CPU/10 GPU)</div>
+                <div class="specs-item"><i class="fa-solid fa-memory"></i> 16GB Unified Memory</div>
+                <div class="specs-item"><i class="fa-solid fa-tv"></i> 15.3" Liquid Retina Display</div>
+                <div class="specs-item"><i class="fa-solid fa-hard-drive"></i> 512GB Ultra Storage</div>
+              </div>
+              <div class="price-box" style="margin-bottom: 15px;">
+                <span class="discount-price">$1,499</span>
+              </div>
+              <button class="buy-now-btn" onclick="addToCart('Apple MacBook Air 15 M3', 1499, 'https://images.pexels.com/photos/2225618/pexels-photo-2225618.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600')">
+                <i class="fa-solid fa-bag-shopping"></i> Buy Now
+              </button>
+            </div>
+          </div>
+
+          <!-- Model 4 -->
+          <div class="model-card">
+            <div class="model-img-wrapper">
+              <img src="https://images.pexels.com/photos/30469970/pexels-photo-30469970.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600" alt="Lenovo ThinkPad X1 Carbon">
+            </div>
+            <div class="model-body">
+              <h3 class="card-title">Lenovo ThinkPad X1 Carbon Gen 12</h3>
+              <div class="specs-list">
+                <div class="specs-item"><i class="fa-solid fa-microchip"></i> Intel Core Ultra 7 155H</div>
+                <div class="specs-item"><i class="fa-solid fa-memory"></i> 32GB LPDDR5X RAM</div>
+                <div class="specs-item"><i class="fa-solid fa-shield-halved"></i> Enterprise Military Grade Security</div>
+                <div class="specs-item"><i class="fa-solid fa-hard-drive"></i> 1TB PCIe NVMe SSD</div>
+              </div>
+              <div class="price-box" style="margin-bottom: 15px;">
+                <span class="discount-price">$1,899</span>
+              </div>
+              <button class="buy-now-btn" onclick="addToCart('ThinkPad X1 Carbon Gen 12', 1899, 'https://images.pexels.com/photos/30469970/pexels-photo-30469970.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600')">
+                <i class="fa-solid fa-bag-shopping"></i> Buy Now
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       6. GAMING SECTION (RGB Effects Design & Neon Style Background)
+       ========================================================================== -->
+    <section class="gaming-section section-padding" id="gaming">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle" style="color: var(--neon-cyan);">Pro Gamer Gear</span>
+          <h2 class="section-title gaming-title">Gaming Zone & RGB Gear</h2>
+          <p style="color: rgba(255,255,255,0.8);">Engineered for competitive esports, extreme fps, and futuristic custom setups.</p>
+        </div>
+
+        <div class="gaming-grid">
+          <!-- Item 1: Gaming PC -->
+          <div class="gaming-card">
+            <div class="gaming-card-img">
+              <img src="https://images.pexels.com/photos/30469968/pexels-photo-30469968.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600" alt="Gaming PCs">
+            </div>
+            <h3 style="font-size: 1.1rem; color: var(--white); margin-bottom: 6px;">Gaming PCs</h3>
+            <p style="font-size: 0.8rem; color: #a0aec0; margin-bottom: 12px;">Custom RTX Liquid Cooled</p>
+            <button class="rgb-btn" onclick="addToCart('Pro RGB Custom Gaming PC', 2799, 'https://images.pexels.com/photos/30469968/pexels-photo-30469968.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600')">
+              <i class="fa-solid fa-bolt"></i> Order PC - $2,799
+            </button>
+          </div>
+
+          <!-- Item 2: Gaming Laptops -->
+          <div class="gaming-card">
+            <div class="gaming-card-img">
+              <img src="https://images.pexels.com/photos/7915216/pexels-photo-7915216.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600" alt="Gaming Laptops">
+            </div>
+            <h3 style="font-size: 1.1rem; color: var(--white); margin-bottom: 6px;">Gaming Laptops</h3>
+            <p style="font-size: 0.8rem; color: #a0aec0; margin-bottom: 12px;">240Hz Display Esports Ready</p>
+            <button class="rgb-btn" onclick="addToCart('Esports Beast 240Hz Laptop', 1999, 'https://images.pexels.com/photos/7915216/pexels-photo-7915216.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600')">
+              <i class="fa-solid fa-bolt"></i> Order Laptop - $1,999
+            </button>
+          </div>
+
+          <!-- Item 3: Gaming Mouse -->
+          <div class="gaming-card">
+            <div class="gaming-card-img">
+              <img src="https://images.pexels.com/photos/28993064/pexels-photo-28993064.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600" alt="Gaming Mouse">
+            </div>
+            <h3 style="font-size: 1.1rem; color: var(--white); margin-bottom: 6px;">Gaming Mouse</h3>
+            <p style="font-size: 0.8rem; color: #a0aec0; margin-bottom: 12px;">30,000 DPI Optical Sensor</p>
+            <button class="rgb-btn" onclick="addToCart('Razer Basilisk V3 Pro RGB', 129, 'https://images.pexels.com/photos/28993064/pexels-photo-28993064.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600')">
+              <i class="fa-solid fa-bolt"></i> Order Mouse - $129
+            </button>
+          </div>
+
+          <!-- Item 4: Gaming Keyboard -->
+          <div class="gaming-card">
+            <div class="gaming-card-img">
+              <img src="https://images.pexels.com/photos/5380584/pexels-photo-5380584.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600" alt="Gaming Keyboard">
+            </div>
+            <h3 style="font-size: 1.1rem; color: var(--white); margin-bottom: 6px;">Gaming Keyboard</h3>
+            <p style="font-size: 0.8rem; color: #a0aec0; margin-bottom: 12px;">Magnetic Switch Rapid Trigger</p>
+            <button class="rgb-btn" onclick="addToCart('Corsair K70 MAX Magnetic RGB', 199, 'https://images.pexels.com/photos/5380584/pexels-photo-5380584.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600')">
+              <i class="fa-solid fa-bolt"></i> Order Keyboard - $199
+            </button>
+          </div>
+
+          <!-- Item 5: Gaming Headset -->
+          <div class="gaming-card">
+            <div class="gaming-card-img">
+              <img src="https://images.pexels.com/photos/7199194/pexels-photo-7199194.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600" alt="Gaming Headset">
+            </div>
+            <h3 style="font-size: 1.1rem; color: var(--white); margin-bottom: 6px;">Gaming Headset</h3>
+            <p style="font-size: 0.8rem; color: #a0aec0; margin-bottom: 12px;">7.1 Surround & Active Noise Cancel</p>
+            <button class="rgb-btn" onclick="addToCart('Razer BlackShark V2 Pro 7.1', 179, 'https://images.pexels.com/photos/7199194/pexels-photo-7199194.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=600')">
+              <i class="fa-solid fa-bolt"></i> Order Headset - $179
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       7. BRANDS SECTION (បង្ហាញ Logo Brands)
+       ========================================================================== -->
+    <section class="brands-section section-padding" id="brands">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Authorized Dealer</span>
+          <h2 class="section-title">Official Partner Brands</h2>
+          <p>We partner with top global tech innovators to deliver 100% genuine products with full warranty.</p>
+        </div>
+
+        <div class="brands-grid">
+          <div class="brand-card"><i class="fa-brands fa-asus"></i> ASUS</div>
+          <div class="brand-card"><i class="fa-solid fa-dragon"></i> MSI</div>
+          <div class="brand-card"><i class="fa-solid fa-laptop"></i> Acer</div>
+          <div class="brand-card"><i class="fa-solid fa-microchip"></i> Lenovo</div>
+          <div class="brand-card"><i class="fa-solid fa-desktop"></i> HP</div>
+          <div class="brand-card"><i class="fa-solid fa-server"></i> Dell</div>
+          <div class="brand-card"><i class="fa-brands fa-apple"></i> Apple</div>
+          <div class="brand-card"><i class="fa-solid fa-memory"></i> Gigabyte</div>
+          <div class="brand-card"><i class="fa-solid fa-headset"></i> Razer</div>
+          <div class="brand-card"><i class="fa-solid fa-gamepad"></i> Logitech</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       8. SOLUTION SECTION (បង្ហាញសេវាកម្ម IT Solutions)
+       ========================================================================== -->
+    <section class="solution-section section-padding" id="solution">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Professional IT Services</span>
+          <h2 class="section-title">IT & Computer Solutions</h2>
+          <p>End-to-end technical support, hardware repairs, network deployment, and custom esports setups.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1 -->
+          <div class="service-card">
+            <div class="service-icon-box"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+            <h3 class="service-title">Computer Repair</h3>
+            <p class="service-desc">Professional diagnostic, motherboard micro-soldering, virus cleanups, thermal repasting, and display replacements.</p>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="service-card">
+            <div class="service-icon-box"><i class="fa-solid fa-user-tie"></i></div>
+            <h3 class="service-title">IT Consulting</h3>
+            <p class="service-desc">Expert advice for businesses on server hardware selection, backup solutions, enterprise security, and workstation planning.</p>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service-card">
+            <div class="service-icon-box"><i class="fa-solid fa-network-wired"></i></div>
+            <h3 class="service-title">Network Installation</h3>
+            <p class="service-desc">Fiber optic wiring, high-speed Wi-Fi 7 mesh routers, server rack installation, and secure VPN setup for corporate offices.</p>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="service-card">
+            <div class="service-icon-box"><i class="fa-solid fa-microchip"></i></div>
+            <h3 class="service-title">Hardware Upgrade</h3>
+            <p class="service-desc">Instant RAM expansion, high-speed NVMe SSD migration, water-cooling loop installation, and GPU upgrades.</p>
+          </div>
+
+          <!-- Service 5 -->
+          <div class="service-card">
+            <div class="service-icon-box"><i class="fa-solid fa-compact-disc"></i></div>
+            <h3 class="service-title">Software Installation</h3>
+            <p class="service-desc">Genuine Windows 11 Pro activation, Adobe Creative Cloud deployment, antivirus setup, and driver optimizations.</p>
+          </div>
+
+          <!-- Service 6 -->
+          <div class="service-card">
+            <div class="service-icon-box"><i class="fa-solid fa-gamepad"></i></div>
+            <h3 class="service-title">Gaming Setup</h3>
+            <p class="service-desc">Custom RGB desk integration, multi-monitor arm alignment, cable management, audio tuning, and streamer setups.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       9. ABOUT SECTION (ចំណងជើង "About Rakxzy Shop" និង អត្ថបទ)
+       ========================================================================== -->
+    <section class="about-section section-padding" id="about">
+      <div class="container about-grid">
+        <div class="about-text-content">
+          <span class="section-subtitle">Who We Are</span>
+          <h2>About Rakxzy Shop</h2>
+          <p>
+            Rakxzy Shop is a professional computer and technology store providing high-quality laptops, desktops, gaming equipment, computer accessories, and IT solutions. We are committed to delivering genuine products, competitive prices, and excellent customer service.
+          </p>
+
+          <div class="about-features-list">
+            <div class="about-feature"><i class="fa-solid fa-circle-check"></i> 100% Genuine Authorized Products</div>
+            <div class="about-feature"><i class="fa-solid fa-circle-check"></i> Official Manufacturer Warranty</div>
+            <div class="about-feature"><i class="fa-solid fa-circle-check"></i> Competitive Market Pricing</div>
+            <div class="about-feature"><i class="fa-solid fa-circle-check"></i> Rapid Express Door-to-Door Shipping</div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Contact Our Team</a>
+        </div>
+
+        <div class="about-img-box">
+          <img src="https://images.pexels.com/photos/7858742/pexels-photo-7858742.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Rakxzy Shop Store Interior">
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       10. STATISTICS SECTION (5000+ Customers, 2000+ Products, 100+ Brands, 10 Years Experience)
+       ========================================================================== -->
+    <section class="stats-section">
+      <div class="container stats-grid">
+        <div class="stat-card">
+          <i class="fa-solid fa-users stat-icon"></i>
+          <div class="stat-number">5,000+</div>
+          <div class="stat-label">Happy Customers</div>
+        </div>
+
+        <div class="stat-card">
+          <i class="fa-solid fa-boxes-stacked stat-icon"></i>
+          <div class="stat-number">2,000+</div>
+          <div class="stat-label">Products In Stock</div>
+        </div>
+
+        <div class="stat-card">
+          <i class="fa-solid fa-award stat-icon"></i>
+          <div class="stat-number">100+</div>
+          <div class="stat-label">Partner Brands</div>
+        </div>
+
+        <div class="stat-card">
+          <i class="fa-solid fa-calendar-check stat-icon"></i>
+          <div class="stat-number">10 Years</div>
+          <div class="stat-label">Industry Experience</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       11. TESTIMONIALS SECTION ( Customer Review Cards )
+       ========================================================================== -->
+    <section class="testimonials-section section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Customer Reviews</span>
+          <h2 class="section-title">What Our Clients Say</h2>
+          <p>Read genuine feedback from gamers, programmers, and business partners.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card">
+            <i class="fa-solid fa-quote-left quote-icon"></i>
+            <p class="testimonial-text">"Rakxzy Shop built my dream RTX 4090 gaming rig! Cable management was super clean and performance is insane. Best computer store in Phnom Penh!"</p>
+            <div class="client-info">
+              <img src="https://images.pexels.com/photos/4792720/pexels-photo-4792720.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=100&w=100" alt="Customer Avatar" class="client-avatar">
+              <div>
+                <div class="client-name">Sok Visal</div>
+                <div class="client-role">Pro Esports Player</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card">
+            <i class="fa-solid fa-quote-left quote-icon"></i>
+            <p class="testimonial-text">"Bought 15 high-spec workstations and network deployment for our software agency. Rakxzy Shop's IT solutions team delivered on time with top quality!"</p>
+            <div class="client-info">
+              <img src="https://images.pexels.com/photos/5380584/pexels-photo-5380584.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=100&w=100" alt="Customer Avatar" class="client-avatar">
+              <div>
+                <div class="client-name">Chan Nimol</div>
+                <div class="client-role">Tech CTO</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card">
+            <i class="fa-solid fa-quote-left quote-icon"></i>
+            <p class="testimonial-text">"Authentic MacBook Pro M3 Max purchased with official warranty. Staff was friendly, transparent, and provided fast setup assistance!"</p>
+            <div class="client-info">
+              <img src="https://images.pexels.com/photos/28993064/pexels-photo-28993064.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=100&w=100" alt="Customer Avatar" class="client-avatar">
+              <div>
+                <div class="client-name">Sreyneang Kim</div>
+                <div class="client-role">Digital Content Creator</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       12. NEWSLETTER SECTION ( Email Input & Subscribe Button )
+       ========================================================================== -->
+    <section class="newsletter-section">
+      <div class="container newsletter-wrapper">
+        <div class="newsletter-text">
+          <h3>Subscribe To Tech Newsletter</h3>
+          <p>Receive exclusive discount deals, new hardware arrivals, and special promotions directly in your inbox.</p>
+        </div>
+        <form class="newsletter-form" onsubmit="handleSubscribe(event)">
+          <input type="email" id="newsletterEmail" class="newsletter-input" placeholder="Enter your email address..." required>
+          <button type="submit" class="newsletter-btn"><i class="fa-solid fa-paper-plane"></i> Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================================================
+     13. FOOTER SECTION ( Company Info, Quick Links, Categories, Social Media )
+     ========================================================================== -->
+  <footer class="main-footer" id="contact">
+    <div class="container footer-top">
+      <!-- Footer Company Info -->
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <div class="logo-icon"><i class="fa-solid fa-desktop"></i></div>
+          Rakxzy <span>Shop</span>
+        </a>
+        <p>Rakxzy Shop is your leading computer and tech destination. Providing genuine hardware, custom PCs, gaming gear, and enterprise IT services with commitment to quality.</p>
+        <div class="social-links">
+          <a href="#" class="social-btn" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-btn" title="Telegram"><i class="fa-brands fa-telegram"></i></a>
+          <a href="#" class="social-btn" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" class="social-btn" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" class="social-btn" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <!-- Footer Quick Links -->
+      <div>
+        <h4 class="footer-title">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+          <li><a href="#special-offers"><i class="fa-solid fa-angle-right"></i> Special Offers</a></li>
+          <li><a href="#featured"><i class="fa-solid fa-angle-right"></i> Featured Products</a></li>
+          <li><a href="#gaming"><i class="fa-solid fa-angle-right"></i> RGB Gaming Zone</a></li>
+          <li><a href="#about"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Footer Product Categories -->
+      <div>
+        <h4 class="footer-title">Categories</h4>
+        <ul class="footer-links">
+          <li><a href="#laptops"><i class="fa-solid fa-angle-right"></i> Gaming Laptops</a></li>
+          <li><a href="#laptops"><i class="fa-solid fa-angle-right"></i> Custom Workstations</a></li>
+          <li><a href="#categories"><i class="fa-solid fa-angle-right"></i> Graphic Cards (GPU)</a></li>
+          <li><a href="#categories"><i class="fa-solid fa-angle-right"></i> Mechanical Keyboards</a></li>
+          <li><a href="#categories"><i class="fa-solid fa-angle-right"></i> NVMe High-Speed SSD</a></li>
+        </ul>
+      </div>
+
+      <!-- Footer Contact Info -->
+      <div>
+        <h4 class="footer-title">Contact Us</h4>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>Street 271, Khan Sen Sok, Phnom Penh, Cambodia</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-phone"></i>
+          <span>+855 (0) 96 888 7766 / 012 334 556</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <span>sales@rakxzyshop.com</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-clock"></i>
+          <span>Mon - Sun: 8:00 AM - 8:30 PM</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Copyright -->
+    <div class="container footer-bottom">
+      <p>Copyright © 2026 Rakxzy Shop. All Rights Reserved.</p>
+      <div class="payment-methods">
+        <i class="fa-brands fa-cc-visa" title="Visa Card"></i>
+        <i class="fa-brands fa-cc-mastercard" title="MasterCard"></i>
+        <i class="fa-solid fa-building-columns" title="ABA Bank / Local Transfer"></i>
+        <i class="fa-solid fa-wallet" title="Wing / E-Wallet"></i>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+     14. INTERACTIVE CART DRAWER (កន្ត្រកទំនិញ Slide-Out Drawer)
+     ========================================================================== -->
+  <div class="cart-drawer-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3><i class="fa-solid fa-cart-shopping"></i> Your Cart (<span id="cartCountHeader">0</span>)</h3>
+      <button class="close-cart-btn" id="closeCartBtn"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <div class="cart-body" id="cartItemsContainer">
+      <div class="cart-empty-msg">
+        <i class="fa-solid fa-basket-shopping"></i>
+        <p>Your shopping cart is currently empty.</p>
+      </div>
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-subtotal">
+        <span>Total:</span>
+        <span id="cartTotalAmount">$0</span>
+      </div>
+      <button class="checkout-btn" onclick="processCheckout()">
+        <i class="fa-solid fa-credit-card"></i> Proceed To Checkout
+      </button>
+    </div>
+  </aside>
+
+  <!-- Notification Toast Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- ==========================================================================
+     15. JAVASCRIPT LOGIC ( cart drawer, filtering, countdown, toasts )
+     ========================================================================== -->
+  <script>
+    // State management for Cart Items
+    let cart = [];
+
+    // DOM References
+    const cartOverlay = document.getElementById('cartOverlay');
+    const cartDrawer = document.getElementById('cartDrawer');
+    const cartToggleBtn = document.getElementById('cartToggleBtn');
+    const closeCartBtn = document.getElementById('closeCartBtn');
+    const cartBadge = document.getElementById('cartBadge');
+    const cartCountHeader = document.getElementById('cartCountHeader');
+    const cartItemsContainer = document.getElementById('cartItemsContainer');
+    const cartTotalAmount = document.getElementById('cartTotalAmount');
+    const searchInput = document.getElementById('searchInput');
+    const mobileNavBtn = document.getElementById('mobileNavBtn');
+    const mainNav = document.getElementById('mainNav');
+
+    // Cart Drawer Open/Close Logic
+    cartToggleBtn.addEventListener('click', openCart);
+    closeCartBtn.addEventListener('click', closeCart);
+    cartOverlay.addEventListener('click', closeCart);
+
+    function openCart() {
+      cartOverlay.classList.add('active');
+      cartDrawer.classList.add('active');
+    }
+
+    function closeCart() {
+      cartOverlay.classList.remove('active');
+      cartDrawer.classList.remove('active');
+    }
+
+    // Mobile Navigation Toggle
+    mobileNavBtn.addEventListener('click', () => {
+      mainNav.classList.toggle('active');
+    });
+
+    // Add To Cart Functionality
+    function addToCart(name, price, image) {
+      const existingIndex = cart.findIndex(item => item.name === name);
+      if (existingIndex > -1) {
+        cart[existingIndex].quantity += 1;
+      } else {
+        cart.push({ name, price, image, quantity: 1 });
+      }
+      updateCartUI();
+      showToast(`Added "${name}" to your cart!`);
+    }
+
+    // Quantity Modification
+    function changeQuantity(index, delta) {
+      cart[index].quantity += delta;
+      if (cart[index].quantity <= 0) {
+        cart.splice(index, 1);
+      }
+      updateCartUI();
+    }
+
+    // Update Cart UI Render
+    function updateCartUI() {
+      const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+      const subtotal = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+
+      cartBadge.textContent = totalItems;
+      cartCountHeader.textContent = totalItems;
+      cartTotalAmount.textContent = `$${subtotal.toLocaleString()}`;
+
+      if (cart.length === 0) {
+        cartItemsContainer.innerHTML = `
+          <div class="cart-empty-msg">
+            <i class="fa-solid fa-basket-shopping"></i>
+            <p>Your shopping cart is currently empty.</p>
+          </div>
+        `;
+        return;
+      }
+
+      cartItemsContainer.innerHTML = cart.map((item, index) => `
+        <div class="cart-item">
+          <img src="${item.image}" alt="${item.name}">
+          <div class="cart-item-details">
+            <div class="cart-item-title">${item.name}</div>
+            <div class="cart-item-price">$${item.price.toLocaleString()}</div>
+            <div class="cart-item-qty">
+              <button class="qty-btn" onclick="changeQuantity(${index}, -1)">-</button>
+              <span>${item.quantity}</span>
+              <button class="qty-btn" onclick="changeQuantity(${index}, 1)">+</button>
+            </div>
+          </div>
+          <button style="background:none; color:#ef4444;" onclick="changeQuantity(${index}, -${item.quantity})">
+            <i class="fa-solid fa-trash"></i>
+          </button>
+        </div>
+      `).join('');
+    }
+
+    // Toast Notification Banner
+    function showToast(message) {
+      const toastContainer = document.getElementById('toastContainer');
+      const toast = document.createElement('div');
+      toast.className = 'toast';
+      toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color:var(--orange);"></i> <span>${message}</span>`;
+      toastContainer.appendChild(toast);
+
+      setTimeout(() => {
+        toast.remove();
+      }, 3000);
+    }
+
+    // Checkout Alert Handler
+    function processCheckout() {
+      if (cart.length === 0) {
+        showToast('Your cart is empty! Please add products before checking out.');
+        return;
+      }
+      alert(`Thank you for shopping with Rakxzy Shop!\nTotal items: ${cart.reduce((s, i) => s + i.quantity, 0)}\nTotal price: $${cart.reduce((s, i) => s + i.price * i.quantity, 0).toLocaleString()}`);
+      cart = [];
+      updateCartUI();
+      closeCart();
+    }
+
+    // Newsletter Subscribe Form Submission
+    function handleSubscribe(e) {
+      e.preventDefault();
+      const email = document.getElementById('newsletterEmail').value;
+      if (email) {
+        showToast(`Subscribed successfully with ${email}!`);
+        document.getElementById('newsletterEmail').value = '';
+      }
+    }
+
+    // User Profile Quick Modal
+    function openUserModal() {
+      alert('Welcome to Rakxzy Shop Customer Portal.\nPlease login or register an account to track your orders.');
+    }
+
+    // Category Filter Function
+    function filterCategory(cat) {
+      const section = document.getElementById('featured');
+      if (section) {
+        section.scrollIntoView({ behavior: 'smooth' });
+      }
+      showToast(`Showing products for category: ${cat.toUpperCase()}`);
+    }
+
+    // Live Search Filter
+    if (searchInput) {
+      searchInput.addEventListener('input', (e) => {
+        const query = e.target.value.toLowerCase();
+        const cards = document.querySelectorAll('.product-card, .offer-card');
+        cards.forEach(card => {
+          const title = card.getAttribute('data-title') || card.textContent;
+          if (title.toLowerCase().includes(query)) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    }
+
+    // Countdown Timer logic
+    let hours = 18, minutes = 42, seconds = 15;
+    setInterval(() => {
+      seconds--;
+      if (seconds < 0) {
+        seconds = 59;
+        minutes--;
+        if (minutes < 0) {
+          minutes = 59;
+          hours--;
+          if (hours < 0) hours = 24;
+        }
+      }
+      document.getElementById('hours').textContent = String(hours).padStart(2, '0');
+      document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
+      document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
+    }, 1000);
+  </script>
+</body>
+</html>
